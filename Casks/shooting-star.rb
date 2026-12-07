@@ -1,6 +1,6 @@
 cask "shooting-star" do
-  version "0.3.1"
-  sha256 "52a00a8a3b30f8359c6fde904d6fbb2742bf1eadc4f4b5688cadfa2668ace94a"
+  version "0.3.2"
+  sha256 "6cf05385e6b110623dd570a4c9010e0ab0308e71363bd28e7565f2d19c4d1cb4"
 
   url "https://github.com/AndersonJo/Shooting-Star/releases/download/v#{version}/shooting-star-#{version}-macos.zip"
   name "shooting-star"
